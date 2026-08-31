@@ -1,6 +1,6 @@
 # ApexCode's file
 ㅎㅇ 이 repository는 지금까지 배운 파이썬 내용을 정리하고 쌓아두는 repository 입니다. 
-Hi this repository is where I store all(quit all) of the project and what I learned until now.
+Hi this repository is where I store all(quite all) of the project and what I learned until now.
 Still, I have alot to learn.
 
 ---
