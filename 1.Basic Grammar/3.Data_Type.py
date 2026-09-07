@@ -117,12 +117,19 @@ print( Kevin == "cofee" or Kevin == "iced tea")
 
 print( not True)
 # not(논리부정) 연산자는 주어진 조건의
-# 결과에 반대되는 결과값을 줍니다.(not operation gives us the answer oposit of the condition)
+# 결과에 반대되는 결과값을 줍니다.(not operator gives us the answer oposit of the condition)
 
 
+# =====================
+# 9. 특수 연산자(in)
+# =====================
 
-
-
+print ("y" in "python")
+# "Y" 라는 문자열 값이 "python" 이라는 문자열의
+# 일부인지를 확인하는 조건문입니다.
+# in 연산자는 왼쪽에 주어진 값이 오른쪽 값의
+# 일부라면 (오른쪽 값에 포함되어 있다면) True가 됩니다(in is a operator that checks if the left side's string or alphabet is included in the right side.)
+print ("ko" in "welcome")
 
  
 
