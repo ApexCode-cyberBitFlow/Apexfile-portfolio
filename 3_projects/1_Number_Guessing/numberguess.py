@@ -23,6 +23,14 @@ ps: input을 넣을수있는 공간은 터미널을 보시면 됩니다
 import random
 computer = random.randint(1,1000)
 
+def check_valid(p) :
+    while not p.isdigit():
+            print("Sorry. You could only enter numbers.")
+            p = input("Choose a number between 1 and 1,000: ")
+            
+    return int(p)
+
+
 def main():
     total_guess = 1
     
@@ -32,11 +40,7 @@ def main():
     computer = random.randint(1, 1000)
     
     player = input("Choose a number between 1 and 1,000: ")
-    
-
-    while not player.isdigit():
-        print("Sorry. You could only enter numbers.")
-        player = input("Choose a number between 1 and 1,000: ")
+    player = check_valid(player)
     
     
     player = int(player)
@@ -50,11 +54,7 @@ def main():
             print("Too Big!! Retry in a smaller number!")
 
         player = input("Choose a number between 1 and 1,000: ")
-    
-
-        while not player.isdigit():
-            print("Sorry. You could only enter numbers.")
-            player = input("Choose a number between 1 and 1,000: ")
+        player = check_valid(player)
     
     
         player = int(player)

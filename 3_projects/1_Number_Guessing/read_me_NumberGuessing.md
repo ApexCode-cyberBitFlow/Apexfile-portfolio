@@ -31,7 +31,10 @@ copy and paste the program code and run it or download the python file and run t
 
  ### __버전 히스토리(version history)__
 
- * version1.0 (2026-09-21) : 기본적인 코드 완성
- * version1.0 (2026-09-21) : completed the basic code
+ * version0.0 (2026-09-21) : 기본적인 코드 완성
+ * version0.0 (2026-09-21) : completed the basic code
+
+ * version0.15 (2026-09-21) : 코드 축소
+ * version0.15 (2026-09-21) : made the code more simple
 
 
