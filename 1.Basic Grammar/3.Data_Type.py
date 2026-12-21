@@ -138,6 +138,3 @@ print ("ko" in "welcome")
 
 
 
-
-
-
